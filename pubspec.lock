@@ -539,10 +539,10 @@ packages:
     dependency: transitive
     description:
       name: gpx
-      sha256: "0ca645c8b74c1c952c2ebaa69446e9e9c92fe4474eac3a4e69642b0fe688da91"
+      sha256: c3ca1cb20839c1e76798659cb1535531f8ed175e4073d37478169701aab345b0
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.0"
+    version: "2.4.1"
   graphs:
     dependency: transitive
     description:
@@ -900,14 +900,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.5.0"
-  quiver:
-    dependency: transitive
-    description:
-      name: quiver
-      sha256: ea0b925899e64ecdfbf9c7becb60d5b50e706ade44a85b2363be2a22d88117d2
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.2.2"
   rbush:
     dependency: transitive
     description:
