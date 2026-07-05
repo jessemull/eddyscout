@@ -9,7 +9,7 @@ environment:
   sdk: ^3.11.4
 
 dependencies:
-  dio: ^5.7.0
+  dio: ^5.10.0
   eddyscout_core:
     path: ../core
 
